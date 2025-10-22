@@ -31,6 +31,7 @@ The final analysis highlights the Top 10 countries for both metrics.
 **Visualization**
 
 The analytical results were visualized in Looker Studio, where dynamic charts and dashboards were built to compare email and account creation trends across countries.
+[Dashboard](https://lookerstudio.google.com/u/0/reporting/0212fc85-13dd-4735-aed6-b8a9ef05f15d/page/tEnnC/edit)
 
 **Insights**
 
